@@ -52,6 +52,11 @@ Every participant starts their own research project in Session 1 and advances it
 - New in `template/`: prompt 12 (a classical measure, validated), prompt 13 (extract variables with an LLM, checked field by field) and prompt 14 (an estimate from model labels, corrected with your hand codes); a new section of `CLAUDE.md`, "Measures, extraction and estimates". Prompts 12 and 14 are used in Session 5
 - The Archelec texts are under a restrictive licence (CC BY-NC-ND): the notebooks download them, and they stay out of any public repository
 
+## Session 5: images, video, audio, and fine-tuning
+
+- `sessions/05/slides_s5.pdf`: video, from images to embeddings (pixels, objects and faces, CLIP and X-CLIP, descriptions, text on the screen); audio, from sound to text (Whisper, error rates, speakers); an application, where does an ad stand on a left-right line; fine-tuning a small open model on your own codes
+- `sessions/05/live_demo.py`: objects (YOLO) and faces (YuNet) on your own webcam, live. `pip install ultralytics opencv-python`, then `python live_demo.py` (q to quit, f for faces)
+
 ## Rules of the workshop
 
 1. You delegate execution, never understanding.
