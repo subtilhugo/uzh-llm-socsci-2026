@@ -55,6 +55,7 @@ Every participant starts their own research project in Session 1 and advances it
 ## Session 5: images, video, audio, and fine-tuning
 
 - `sessions/05/slides_s5.pdf`: video, from images to embeddings (pixels, objects and faces, CLIP and X-CLIP, descriptions, text on the screen); audio, from sound to text (Whisper, error rates, speakers); an application, where does an ad stand on a left-right line; fine-tuning a small open model on your own codes
+- `sessions/05/s5_meta_pipeline.ipynb`: a real project, fast: the Meta video ads of the 2024 US campaign, from the Ad Library to an ideal point per ad, step by step ([open it in Colab](https://colab.research.google.com/github/subtilhugo/uzh-llm-socsci-2026/blob/main/sessions/05/s5_meta_pipeline.ipynb))
 - `sessions/05/live_demo.py`: objects (YOLO) and faces (YuNet) on your own webcam, live. `pip install ultralytics opencv-python`, then `python live_demo.py` (q to quit, f for faces)
 
 ## Rules of the workshop
